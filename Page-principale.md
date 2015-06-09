@@ -8,7 +8,7 @@ Vous aurez alors l'arborescence : /votre-moodle/filter/podlille1/
 
 
 # Utilisation
-Pour des raisons de performances, mais aussi pour éviter d'éventuel problème d'incompatibilité avec d'autres filtres, nous recommandons de n'activer le filtre qu'au niveau du cours qui en aura l'utilité, ou encore mieux, au niveau de l'activité.
+Pour des raisons de performances, mais aussi pour éviter d'éventuel problème d'incompatibilité avec d'autres filtres, nous recommandons de n'activer le filtre qu'au niveau de l'activité qui en aura l'utilité, ou - au pire - au niveau du cours.
 
 À l'installation, vous pourrez configurer :
 - l'url du serveur pod sur lequel se trouveront vos vidéos à filtrer ; par défaut à http://pod.univ-lille1.fr
