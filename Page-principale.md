@@ -3,8 +3,10 @@ Le filtre podLille1 permet de remplacer de façon automatique une url vers une v
 
 
 # Installation
-Récupérer l'archive .zip de github, puis allez la désarchiver dans le dossier /votre-moodle/filter/
-Vous aurez alors l'arborescence : /votre-moodle/filter/podlille1/
+- Récupérez l'archive .zip de github
+- Désarchivez-la dans le dossier /votre-moodle/filter/
+- Renommez le dossier filter_podlille1-master en podlille1
+Vous devez alors avoir l'arborescence : /votre-moodle/filter/podlille1/
 
 
 # Utilisation
